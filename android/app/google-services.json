@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611672600175",
+    "project_id": "nysa-3161a",
+    "storage_bucket": "nysa-3161a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611672600175:android:137c6ed716f8b68f93a79a",
+        "android_client_info": {
+          "package_name": "com.comsats.wss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlDgAeSe7ve144_7GjdC5mj9ZXinZ8XkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
